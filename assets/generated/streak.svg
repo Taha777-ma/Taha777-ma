@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 350" width="1280" height="350" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="streak-title streak-desc">
   <title id="streak-title">Streak</title>
-  <desc id="streak-desc">Contribution streak card: 71 total contributions (23 private) from 21 Dec 2025 – 20 Dec 2026. Longest streak: 5 days (20 Nov 2026 – 24 Nov 2026). Current streak: 1 day (20 Dec 2026).</desc>
+  <desc id="streak-desc">Contribution streak card: 72 total contributions (23 private) from 21 Dec 2025 – 20 Dec 2026. Longest streak: 5 days (20 Nov 2026 – 24 Nov 2026). Current streak: 1 day (20 Dec 2026).</desc>
   <style>
     .week-col{opacity:1}
     .day-streak{fill:#FF5A5E}
@@ -502,7 +502,7 @@
         <rect class="day-cell" data-date="2026-12-19" data-count="0" x="984.5" y="194" width="11" height="11" rx="2" fill="#140708"/>
       </g>
       <g class="week-col" data-week="52" style="--week-delay:3.14s">
-        <rect class="day-cell" data-date="2026-12-20" data-count="6" x="998.5" y="110" width="11" height="11" rx="2" fill="#9A0B10"/>
+        <rect class="day-cell" data-date="2026-12-20" data-count="7" x="998.5" y="110" width="11" height="11" rx="2" fill="#9A0B10"/>
         <rect class="day-empty" x="998.5" y="124" width="11" height="11" rx="2" fill="none"/>
         <rect class="day-empty" x="998.5" y="138" width="11" height="11" rx="2" fill="none"/>
         <rect class="day-empty" x="998.5" y="152" width="11" height="11" rx="2" fill="none"/>
@@ -514,7 +514,7 @@
     <rect class="stats-divider" x="40" y="221" width="1200" height="1" fill="#2A1416"/>
     <g id="streak-stats">
       <g id="stat-total">
-        <text class="total-value" x="40" y="269" fill="#FBF3EC" font-size="40" font-weight="700">71</text>
+        <text class="total-value" x="40" y="269" fill="#FBF3EC" font-size="40" font-weight="700">72</text>
         <text class="total-label" x="40" y="291" fill="#A98F8B" font-size="14" font-weight="400">contributions in the last year</text>
         <circle class="private-dot" cx="43" cy="306" r="3" fill="#E1141A"/>
         <text class="private-label" x="54" y="310" fill="#A98F8B" font-size="12" font-weight="400">23 private</text>
