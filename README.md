@@ -13,8 +13,11 @@
 </p>
 
 <p align="center">
-  <img src="assets/generated/stats.svg" alt="Statistiques d'activité GitHub : commits, pull requests, issues, étoiles et dépôts" width="49%" />
-  <img src="assets/generated/projects.svg" alt="Projets sélectionnés, dont TS-Multi-Techniques" width="49%" />
+  <img src="assets/generated/stats.svg" alt="Statistiques d'activité GitHub : commits, pull requests, issues, étoiles et dépôts" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/generated/projects.svg" alt="Projets sélectionnés, dont TS-Multi-Techniques" width="100%" />
 </p>
 
 <p align="center">
