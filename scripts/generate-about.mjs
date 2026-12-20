@@ -51,7 +51,7 @@ const LAYOUT = Object.freeze({
 });
 const COMMITS = Object.freeze([
   Object.freeze({
-    message: 'Building digital products with Laravel & React',
+    message: 'Building modern digital experiences through code, creativity & innovation.',
     date: 'Present',
   }),
   Object.freeze({

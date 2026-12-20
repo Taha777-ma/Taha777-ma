@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="about-title about-desc">
   <title id="about-title">About</title>
-  <desc id="about-desc">Git log styled About card summarizing four commits on main: HEAD, Building digital products with Laravel &amp; React (Present); Full-Stack Developer — Freelance (2024 – Present); Multimedia Development — Institut Quasar (2024 – 2026); Baccalauréat — Physical Sciences (2022 – 2023).</desc>
+  <desc id="about-desc">Git log styled About card summarizing four commits on main: HEAD, Building modern digital experiences through code, creativity &amp; innovation. (Present); Full-Stack Developer — Freelance (2024 – Present); Multimedia Development — Institut Quasar (2024 – 2026); Baccalauréat — Physical Sciences (2022 – 2023).</desc>
   <style>
     .commit-row{opacity:1}
     .branch-line{opacity:1;stroke-dashoffset:0}
@@ -34,9 +34,9 @@
     <g id="commit-list">
     <g class="commit-row row-1" data-row="1">
       <rect id="node-1" class="node node-head" x="40" y="149" width="14" height="14" rx="2" fill="none" stroke="#E1141A" stroke-width="2"/>
-      <text class="hash" x="80" y="161" fill="#A98F8B" font-size="16">7593f9e</text>
+      <text class="hash" x="80" y="161" fill="#A98F8B" font-size="16">a6b111b</text>
       <text class="head-ref" x="200" y="161" fill="#FF5A5E" font-size="16" font-weight="600">(HEAD -&gt; main)</text>
-      <text class="message" x="356" y="162" fill="#FBF3EC" font-size="18" font-weight="400">Building digital products with Laravel &amp; React</text>
+      <text class="message" x="356" y="162" fill="#FBF3EC" font-size="18" font-weight="400">Building modern digital experiences through code, creativity &amp; innovation.</text>
       <text class="date" x="1240" y="161" text-anchor="end" fill="#A98F8B" font-size="16">Present</text>
     </g>
     <g class="commit-row row-2" data-row="2">
