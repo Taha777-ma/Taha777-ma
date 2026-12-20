@@ -93,8 +93,8 @@ const LINKS = Object.freeze([
   }),
   Object.freeze({
     label: 'Email',
-    value: 'aomaritaha@gmail.com',
-    url: 'mailto:aomaritaha@gmail.com',
+    value: 'omarit724@gmail.com',
+    url: 'mailto:omarit724@gmail.com',
     icon: 'email',
   }),
 ]);

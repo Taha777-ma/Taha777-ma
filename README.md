@@ -32,7 +32,7 @@
   <a href="https://www.instagram.com/mohamedtaha.dev/">Instagram</a> ·
   <a href="https://github.com/Taha777-ma">GitHub</a> ·
   <a href="https://mohamed-taha-el-aomari.vercel.app/">Portfolio</a> ·
-  <a href="mailto:aomaritaha@gmail.com">Email</a>
+  <a href="mailto:omarit724@gmail.com">Email</a>
 </p>
 
 <p align="center">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 214" width="1280" height="214" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="links-title links-desc">
   <title id="links-title">Links</title>
-  <desc id="links-desc">Links card with four visual buttons: Instagram (@mohamedtaha.dev) at https://www.instagram.com/mohamedtaha.dev/; GitHub (Taha777-ma) at https://github.com/Taha777-ma; Portfolio (mohamed-taha-el-aomari.vercel.app) at https://mohamed-taha-el-aomari.vercel.app/; Email (aomaritaha@gmail.com) at mailto:aomaritaha@gmail.com. No clickable links or external resources are embedded in the SVG.</desc>
+  <desc id="links-desc">Links card with four visual buttons: Instagram (@mohamedtaha.dev) at https://www.instagram.com/mohamedtaha.dev/; GitHub (Taha777-ma) at https://github.com/Taha777-ma; Portfolio (mohamed-taha-el-aomari.vercel.app) at https://mohamed-taha-el-aomari.vercel.app/; Email (omarit724@gmail.com) at mailto:omarit724@gmail.com. No clickable links or external resources are embedded in the SVG.</desc>
   <style>
     .link-button{opacity:1;transform:none}
     @keyframes link-1{0%{opacity:0;transform:translateY(6px)}4%,89%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
@@ -47,7 +47,7 @@
         <rect class="link-button-bg" x="980" y="108" width="260" height="88" rx="8" fill="#140708" stroke="#2A1416" stroke-width="1"/>
         <g class="logo logo-email" data-source="drawn" transform="translate(996 126)" fill="none" stroke="#FBF3EC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M4 7l8 6 8-6"/></g>
         <text class="link-label" x="1030" y="144" fill="#FBF3EC" font-size="16" font-weight="600">Email</text>
-        <text class="link-value" x="996" y="174" fill="#A98F8B" font-size="13">aomaritaha@gmail.com</text>
+        <text class="link-value" x="996" y="174" fill="#A98F8B" font-size="13">omarit724@gmail.com</text>
       </g>
     </g>
   </g>
