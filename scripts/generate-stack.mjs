@@ -110,12 +110,12 @@ const SIMPLE_ICON_PATHS = Object.freeze({
     'M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z',
 });
 
-// Photoshop and Illustrator are not present in simple-icons 16.41.0.
+// Photoshop and Illustrator are not present in simple-icons 16.41.0; monochrome filled badges matching #FBF3EC.
 const FALLBACK_ICON_PATHS = Object.freeze({
   photoshop:
-    'M5 18.8V5h4.3a3.4 3.4 0 0 1 0 6.8H5 M19.7 12.6c-.6-.7-1.4-1-2.4-1-1.4 0-2.6.7-2.6 1.8 0 1.2.9 1.6 2.4 2.1 1.5.5 2.5 1 2.5 2.1 0 1.3-1.2 2.2-2.9 2.2-1.2 0-2.2-.4-3-1.1',
+    'M1.5 0h21A1.5 1.5 0 0 1 24 1.5v21a1.5 1.5 0 0 1-1.5 1.5h-21A1.5 1.5 0 0 1 0 22.5v-21A1.5 1.5 0 0 1 1.5 0zM4.5 6.2v11.6h2.2v-4.7h1.9c2.1 0 3.4-1.4 3.4-3.5 0-2.1-1.3-3.4-3.4-3.4H4.5zM6.7 8.1h1.7c1 0 1.6.6 1.6 1.55 0 .95-.6 1.55-1.6 1.55H6.7V8.1zM19.1 11c-.6-.5-1.4-.8-2.3-.8-.9 0-1.4.35-1.4.85 0 .55.55.8 1.6 1.1 1.55.45 2.55 1.1 2.55 2.6 0 1.75-1.4 3.05-3.6 3.05-1.35 0-2.5-.4-3.35-1.1l.95-1.6c.7.55 1.5.9 2.35.9.95 0 1.5-.35 1.5-.95 0-.6-.55-.85-1.65-1.15-1.5-.45-2.45-1.1-2.45-2.55 0-1.65 1.35-2.85 3.4-2.85 1.25 0 2.3.35 3.1.95L19.1 11z',
   illustrator:
-    'M3.8 19 9 5l5.2 14M5.8 14.2h6.4 M18.2 10.8V19 M18.2 6.6v.1',
+    'M1.5 0h21A1.5 1.5 0 0 1 24 1.5v21a1.5 1.5 0 0 1-1.5 1.5h-21A1.5 1.5 0 0 1 0 22.5v-21A1.5 1.5 0 0 1 1.5 0zM7.6 6.2 4 17.8h2.3l.75-2.6h3.4l.75 2.6h2.3L9.9 6.2H7.6zM8.75 8.8l1.2 4.5h-2.4l1.2-4.5zM15.8 6h2.3v2.2h-2.3V6zM15.8 9.6h2.3v8.2h-2.3V9.6z',
 });
 
 const TECHNOLOGIES = Object.freeze([
@@ -182,7 +182,7 @@ function buildLogo(technology, tileX, tileY) {
 
   if (technology.source === 'fallback') {
     const pathData = FALLBACK_ICON_PATHS[technology.slug];
-    return `<g class="logo logo-fallback" data-source="fallback" transform="${transform}" fill="none" stroke="${PALETTE.accent}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${pathData}"/></g>`;
+    return `<g class="logo logo-fallback" data-source="fallback" transform="${transform}" fill="${PALETTE.text}" fill-rule="evenodd" aria-hidden="true"><path d="${pathData}"/></g>`;
   }
 
   const pathData = SIMPLE_ICON_PATHS[technology.slug];
