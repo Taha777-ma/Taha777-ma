@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="stats-title stats-desc">
+  <title id="stats-title">Stats</title>
+  <desc id="stats-desc">GitHub activity stats: 40 commits, 2 pull requests, 0 issues, 2 stars, and 2 repositories.</desc>
+  <style>
+    .chart,.tower-block{opacity:1}
+    .tower-block{transform-box:fill-box;transform-origin:50% 50%}
+    @keyframes chart-cycle{0%{opacity:0}2.5%{opacity:1}84%{opacity:1}90%,100%{opacity:0}}
+    @keyframes block-drop{0%{opacity:0;transform:translateY(-18px)}2.5%{opacity:1;transform:translateY(0)}89.9%{opacity:1;transform:translateY(0)}90%,100%{opacity:0;transform:translateY(0)}}
+    @media (prefers-reduced-motion:no-preference){
+      .chart{animation:chart-cycle 12s linear 0s infinite both}
+      .tower-block{animation:block-drop 12s ease-out infinite both;animation-delay:calc(var(--block-delay) - 12s)}
+    }
+    @media (prefers-reduced-motion:reduce){.chart,.tower-block{animation:none;opacity:1;transform:none}}
+  </style>
+  <rect id="card" x="0.5" y="0.5" width="1279" height="439" rx="24" fill="#0B0506" stroke="#2A1416" stroke-width="1"/>
+  <g id="stats-content" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">
+    <g id="title-bar">
+      <rect id="title-mark" x="40" y="43" width="8" height="8" rx="1" fill="#E1141A"/>
+      <text class="title-stats" x="58" y="55" fill="#FBF3EC" font-size="14" font-weight="700">stats</text>
+      <text class="title-subtitle" x="116" y="55" fill="#A98F8B" font-size="14" font-weight="400">github activity</text>
+      <rect x="40" y="86" width="1200" height="1" fill="#2A1416"/>
+    </g>
+    <g id="stats-chart" class="chart" data-columns="5">
+      <g id="tower-1" class="tower" data-metric="commits" data-value="40" data-blocks="15">
+        <text class="metric-value" x="160" y="124" text-anchor="middle" fill="#FBF3EC" font-size="28" font-weight="700">40</text>
+          <rect class="tower-block" x="153" y="368" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0s"/>
+          <rect class="tower-block" x="153" y="352" width="14" height="14" rx="2" fill="#9A0B10" style="--block-delay:0.05s"/>
+          <rect class="tower-block" x="153" y="336" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0.1s"/>
+          <rect class="tower-block" x="153" y="320" width="14" height="14" rx="2" fill="#9A0B10" style="--block-delay:0.15s"/>
+          <rect class="tower-block" x="153" y="304" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0.2s"/>
+          <rect class="tower-block" x="153" y="288" width="14" height="14" rx="2" fill="#9A0B10" style="--block-delay:0.25s"/>
+          <rect class="tower-block" x="153" y="272" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0.3s"/>
+          <rect class="tower-block" x="153" y="256" width="14" height="14" rx="2" fill="#9A0B10" style="--block-delay:0.35s"/>
+          <rect class="tower-block" x="153" y="240" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0.4s"/>
+          <rect class="tower-block" x="153" y="224" width="14" height="14" rx="2" fill="#9A0B10" style="--block-delay:0.45s"/>
+          <rect class="tower-block" x="153" y="208" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0.5s"/>
+          <rect class="tower-block" x="153" y="192" width="14" height="14" rx="2" fill="#9A0B10" style="--block-delay:0.55s"/>
+          <rect class="tower-block" x="153" y="176" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0.6s"/>
+          <rect class="tower-block" x="153" y="160" width="14" height="14" rx="2" fill="#9A0B10" style="--block-delay:0.65s"/>
+          <rect class="tower-block" x="153" y="144" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0.7s"/>
+        <text class="metric-label" x="160" y="414" text-anchor="middle" fill="#A98F8B" font-size="14" font-weight="400">COMMITS</text>
+      </g>
+      <g id="tower-2" class="tower" data-metric="pullRequests" data-value="2" data-blocks="5">
+        <text class="metric-value" x="400" y="284" text-anchor="middle" fill="#FBF3EC" font-size="28" font-weight="700">2</text>
+          <rect class="tower-block" x="393" y="368" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0.2s"/>
+          <rect class="tower-block" x="393" y="352" width="14" height="14" rx="2" fill="#9A0B10" style="--block-delay:0.25s"/>
+          <rect class="tower-block" x="393" y="336" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0.3s"/>
+          <rect class="tower-block" x="393" y="320" width="14" height="14" rx="2" fill="#9A0B10" style="--block-delay:0.35s"/>
+          <rect class="tower-block" x="393" y="304" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0.4s"/>
+        <text class="metric-label" x="400" y="414" text-anchor="middle" fill="#A98F8B" font-size="14" font-weight="400">PRS</text>
+      </g>
+      <g id="tower-3" class="tower" data-metric="issues" data-value="0" data-blocks="0">
+        <text class="metric-value" x="640" y="362" text-anchor="middle" fill="#FBF3EC" font-size="28" font-weight="700">0</text>
+        <text class="metric-label" x="640" y="414" text-anchor="middle" fill="#A98F8B" font-size="14" font-weight="400">ISSUES</text>
+      </g>
+      <g id="tower-4" class="tower" data-metric="stars" data-value="2" data-blocks="5">
+        <text class="metric-value" x="880" y="284" text-anchor="middle" fill="#FBF3EC" font-size="28" font-weight="700">2</text>
+          <rect class="tower-block" x="873" y="368" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0.6s"/>
+          <rect class="tower-block" x="873" y="352" width="14" height="14" rx="2" fill="#9A0B10" style="--block-delay:0.65s"/>
+          <rect class="tower-block" x="873" y="336" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0.7s"/>
+          <rect class="tower-block" x="873" y="320" width="14" height="14" rx="2" fill="#9A0B10" style="--block-delay:0.75s"/>
+          <rect class="tower-block" x="873" y="304" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0.8s"/>
+        <text class="metric-label" x="880" y="414" text-anchor="middle" fill="#A98F8B" font-size="14" font-weight="400">STARS</text>
+      </g>
+      <g id="tower-5" class="tower" data-metric="repositories" data-value="2" data-blocks="5">
+        <text class="metric-value" x="1120" y="284" text-anchor="middle" fill="#FBF3EC" font-size="28" font-weight="700">2</text>
+          <rect class="tower-block" x="1113" y="368" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0.8s"/>
+          <rect class="tower-block" x="1113" y="352" width="14" height="14" rx="2" fill="#9A0B10" style="--block-delay:0.85s"/>
+          <rect class="tower-block" x="1113" y="336" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:0.9s"/>
+          <rect class="tower-block" x="1113" y="320" width="14" height="14" rx="2" fill="#9A0B10" style="--block-delay:0.95s"/>
+          <rect class="tower-block" x="1113" y="304" width="14" height="14" rx="2" fill="#E1141A" style="--block-delay:1s"/>
+        <text class="metric-label" x="1120" y="414" text-anchor="middle" fill="#A98F8B" font-size="14" font-weight="400">REPOS</text>
+      </g>
+    </g>
+  </g>
+</svg>

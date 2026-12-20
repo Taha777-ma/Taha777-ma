@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="about-title about-desc">
+  <title id="about-title">About</title>
+  <desc id="about-desc">Git log styled About card summarizing four commits on main: HEAD, Building digital products with Laravel &amp; React (Present); Full-Stack Developer — Freelance (2024 – Present); Multimedia Development — Institut Quasar (2024 – 2026); Baccalauréat — Physical Sciences (2022 – 2023).</desc>
+  <style>
+    .commit-row{opacity:1}
+    .branch-line{opacity:1;stroke-dashoffset:0}
+    @keyframes branch-cycle{0%{stroke-dashoffset:178;opacity:1}15%{stroke-dashoffset:0;opacity:1}89%{stroke-dashoffset:0;opacity:1}94%,100%{stroke-dashoffset:0;opacity:0}}
+    @keyframes row-1{0%{opacity:0}4%{opacity:1}89%{opacity:1}94%,100%{opacity:0}}
+    @keyframes row-2{0%,5%{opacity:0}9%{opacity:1}89%{opacity:1}94%,100%{opacity:0}}
+    @keyframes row-3{0%,10%{opacity:0}14%{opacity:1}89%{opacity:1}94%,100%{opacity:0}}
+    @keyframes row-4{0%,15%{opacity:0}19%{opacity:1}89%{opacity:1}94%,100%{opacity:0}}
+    @media (prefers-reduced-motion:no-preference){
+      .commit-row.row-1{animation:row-1 12s ease 0s infinite normal both}
+      .commit-row.row-2{animation:row-2 12s ease 0s infinite normal both}
+      .commit-row.row-3{animation:row-3 12s ease 0s infinite normal both}
+      .commit-row.row-4{animation:row-4 12s ease 0s infinite normal both}
+      .branch-line{animation:branch-cycle 12s linear 0s infinite normal both}
+    }
+    @media (prefers-reduced-motion:reduce){
+      .commit-row,.branch-line{animation:none;opacity:1}
+      .branch-line{stroke-dashoffset:0}
+    }
+  </style>
+  <rect id="card" x="0.5" y="0.5" width="1279" height="419" rx="24" fill="#0B0506" stroke="#2A1416" stroke-width="1"/>
+  <g id="about-content" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">
+    <g id="title-bar">
+      <rect id="title-mark" x="40" y="43" width="8" height="8" rx="1" fill="#E1141A"/>
+      <text class="title-about" x="58" y="55" fill="#FBF3EC" font-size="14" font-weight="700">about</text>
+      <text class="title-command" x="116" y="55" fill="#A98F8B" font-size="14" font-weight="400">git log --graph</text>
+      <rect x="40" y="86" width="1200" height="1" fill="#2A1416"/>
+    </g>
+    <line class="branch-line" x1="47" y1="163" x2="47" y2="341" stroke-dasharray="178 178" stroke-dashoffset="0" stroke="#E1141A" stroke-width="2" stroke-opacity=".72"/>
+    <g id="commit-list">
+    <g class="commit-row row-1" data-row="1">
+      <rect id="node-1" class="node node-head" x="40" y="149" width="14" height="14" rx="2" fill="none" stroke="#E1141A" stroke-width="2"/>
+      <text class="hash" x="80" y="161" fill="#A98F8B" font-size="16">7593f9e</text>
+      <text class="head-ref" x="200" y="161" fill="#FF5A5E" font-size="16" font-weight="600">(HEAD -&gt; main)</text>
+      <text class="message" x="356" y="162" fill="#FBF3EC" font-size="18" font-weight="400">Building digital products with Laravel &amp; React</text>
+      <text class="date" x="1240" y="161" text-anchor="end" fill="#A98F8B" font-size="16">Present</text>
+    </g>
+    <g class="commit-row row-2" data-row="2">
+      <rect id="node-2" class="node" x="40" y="213" width="14" height="14" rx="2" fill="#E1141A"/>
+      <text class="hash" x="80" y="225" fill="#A98F8B" font-size="16">8cb7d17</text>
+      <text class="message" x="200" y="226" fill="#FBF3EC" font-size="18" font-weight="400">Full-Stack Developer — Freelance</text>
+      <text class="date" x="1240" y="225" text-anchor="end" fill="#A98F8B" font-size="16">2024 – Present</text>
+    </g>
+    <g class="commit-row row-3" data-row="3">
+      <rect id="node-3" class="node" x="40" y="277" width="14" height="14" rx="2" fill="#E1141A"/>
+      <text class="hash" x="80" y="289" fill="#A98F8B" font-size="16">974326f</text>
+      <text class="message" x="200" y="290" fill="#FBF3EC" font-size="18" font-weight="400">Multimedia Development — Institut Quasar</text>
+      <text class="date" x="1240" y="289" text-anchor="end" fill="#A98F8B" font-size="16">2024 – 2026</text>
+    </g>
+    <g class="commit-row row-4" data-row="4">
+      <rect id="node-4" class="node" x="40" y="341" width="14" height="14" rx="2" fill="#E1141A"/>
+      <text class="hash" x="80" y="353" fill="#A98F8B" font-size="16">eeda971</text>
+      <text class="message" x="200" y="354" fill="#FBF3EC" font-size="18" font-weight="400">Baccalauréat — Physical Sciences</text>
+      <text class="date" x="1240" y="353" text-anchor="end" fill="#A98F8B" font-size="16">2022 – 2023</text>
+    </g>
+    </g>
+  </g>
+</svg>

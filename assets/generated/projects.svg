@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="projects-title projects-desc">
+  <title id="projects-title">Projects</title>
+  <desc id="projects-desc">Selected repositories: TS-Multi-Techniques — Application web multi-techniques développée avec Laravel, PHP et MySQL. Language: PHP. Stars: 1. Tags: Laravel, PHP, MySQL.</desc>
+  <style>
+    .project-card,.tag{opacity:1;transform:none}
+    .tag{transform-box:fill-box;transform-origin:50% 50%}
+    @keyframes projects-card{0%{opacity:0;transform:translateY(8px)}5%,89%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
+    @keyframes tag-pop-1{0%,6%{opacity:0;transform:scale(.82)}8.5%,89%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(1)}}
+    @keyframes tag-pop-2{0%,6.833%{opacity:0;transform:scale(.82)}9.333%,89%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(1)}}
+    @keyframes tag-pop-3{0%,7.667%{opacity:0;transform:scale(.82)}10.167%,89%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(1)}}
+    @media (prefers-reduced-motion:no-preference){
+      .project-card{animation:projects-card 12s ease-in-out 0s infinite both}
+      .tag.tag-1{animation:tag-pop-1 12s ease-out 0s infinite both}
+      .tag.tag-2{animation:tag-pop-2 12s ease-out 0s infinite both}
+      .tag.tag-3{animation:tag-pop-3 12s ease-out 0s infinite both}
+    }
+    @media (prefers-reduced-motion:reduce){.project-card,.tag{animation:none;opacity:1;transform:none}}
+  </style>
+  <rect id="card" x="0.5" y="0.5" width="1279" height="319" rx="24" fill="#0B0506" stroke="#2A1416" stroke-width="1"/>
+  <g id="projects-content" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">
+    <g id="title-bar">
+      <rect id="title-mark" x="40" y="43" width="8" height="8" rx="1" fill="#E1141A"/>
+      <text class="title-projects" x="58" y="55" fill="#FBF3EC" font-size="14" font-weight="700">projects</text>
+      <text class="title-subtitle" x="141" y="55" fill="#A98F8B" font-size="14" font-weight="400">selected repositories</text>
+      <rect x="40" y="86" width="1200" height="1" fill="#2A1416"/>
+    </g>
+    <g id="project-list">
+      <g id="project-1" class="project-card" data-repository="TS-Multi-Techniques">
+        <rect class="project-surface" x="40" y="108" width="1200" height="184" rx="16" fill="#140708" stroke="#2A1416" stroke-width="1"/>
+        <text class="project-name" x="72" y="152" fill="#FBF3EC" font-size="22" font-weight="700">TS-Multi-Techniques</text>
+        <text class="project-description" fill="#A98F8B" font-size="16"><tspan x="72" y="189">Application web multi-techniques</tspan> <tspan x="72" y="213">développée avec Laravel, PHP et MySQL.</tspan></text>
+        <g class="project-tags"><g class="tag tag-1" data-tag="Laravel"><rect x="72" y="242" width="79" height="28" rx="14" fill="#0B0506" stroke="#2A1416" stroke-width="1"/><text x="86" y="260" fill="#FBF3EC" font-size="12" font-weight="500">Laravel</text></g><g class="tag tag-2" data-tag="PHP"><rect x="161" y="242" width="50" height="28" rx="14" fill="#0B0506" stroke="#2A1416" stroke-width="1"/><text x="175" y="260" fill="#FBF3EC" font-size="12" font-weight="500">PHP</text></g><g class="tag tag-3" data-tag="MySQL"><rect x="221" y="242" width="64" height="28" rx="14" fill="#0B0506" stroke="#2A1416" stroke-width="1"/><text x="235" y="260" fill="#FBF3EC" font-size="12" font-weight="500">MySQL</text></g></g>
+        <g class="project-meta" data-language="PHP" data-stars="1"><circle class="language-dot" cx="1121.6" cy="255" r="4" fill="#E1141A"/><text class="language-name" x="1133.6" y="260" fill="#A98F8B" font-size="15">PHP</text><text class="star-glyph" x="1184.6" y="260" fill="#E1141A" font-size="14">★</text><text class="star-count" x="1199" y="260" fill="#A98F8B" font-size="15">1</text></g>
+      </g>
+    </g>
+  </g>
+</svg>

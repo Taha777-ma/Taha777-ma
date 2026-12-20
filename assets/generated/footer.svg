@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" width="1280" height="200" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="footer-title footer-desc">
+  <title id="footer-title">Footer</title>
+  <desc id="footer-desc">git push origin main, progress bar, Everything up-to-date</desc>
+  <style>
+    .terminal-group{opacity:1}
+    .command-text{clip-path:inset(0 0 0 0)}
+    .progress-cell{fill:#E1141A}
+    .final-line{opacity:1}
+    @keyframes terminal-cycle{0%,88%{opacity:1}94%,100%{opacity:0}}
+    @keyframes cmd-type{0%{clip-path:inset(0 100% 0 0)}10%,100%{clip-path:inset(0 0 0 0)}}
+    @keyframes cell-fill{0%{fill:#140708}1%,99%{fill:#E1141A}100%{fill:#140708}}
+    @keyframes final-fade{0%,26%{opacity:0}30%,94%{opacity:1}100%{opacity:0}}
+    @media (prefers-reduced-motion:no-preference){
+      .terminal-group{animation:terminal-cycle 12s linear 0s infinite both}
+      .command-text{animation:cmd-type 12s steps(20,end) 0s infinite both}
+      .progress-cell{animation:cell-fill 12s linear infinite both;animation-delay:calc(var(--cell-delay) - 12s)}
+      .final-line{animation:final-fade 12s ease-out 0s infinite both}
+    }
+    @media (prefers-reduced-motion:reduce){
+      .terminal-group,.command-text,.progress-cell,.final-line{animation:none}
+      .terminal-group,.final-line{opacity:1}
+      .command-text{clip-path:inset(0 0 0 0)}
+      .progress-cell{fill:#E1141A}
+    }
+  </style>
+  <rect id="card" x="0.5" y="0.5" width="1279" height="199" rx="24" fill="#0B0506" stroke="#2A1416" stroke-width="1"/>
+  <g id="footer-content" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace">
+    <g id="title-bar">
+      <rect id="title-mark" x="40" y="43" width="8" height="8" rx="1" fill="#E1141A"/>
+      <text class="title-footer" x="58" y="55" fill="#FBF3EC" font-size="14" font-weight="700">footer</text>
+      <text class="title-subtitle" x="124" y="55" fill="#A98F8B" font-size="14" font-weight="400">end of file</text>
+      <rect x="40" y="86" width="1200" height="1" fill="#2A1416"/>
+    </g>
+    <g id="terminal" class="terminal-group">
+      <g id="command-line">
+        <text class="command-prompt" x="40" y="118" fill="#E1141A" font-size="16" font-weight="700">$</text>
+        <text class="command-text" x="58" y="118" fill="#FBF3EC" font-size="16" font-weight="400">git push origin main</text>
+      </g>
+      <g id="progress-row">
+        <text class="progress-label" x="40" y="148" fill="#A98F8B" font-size="13" font-weight="400">pushing</text>
+        <g id="progress-bar" data-cells="20">
+        <rect class="progress-cell cell-1" x="112" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:1.4s"/>
+        <rect class="progress-cell cell-2" x="128" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:1.48s"/>
+        <rect class="progress-cell cell-3" x="144" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:1.56s"/>
+        <rect class="progress-cell cell-4" x="160" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:1.64s"/>
+        <rect class="progress-cell cell-5" x="176" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:1.72s"/>
+        <rect class="progress-cell cell-6" x="192" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:1.8s"/>
+        <rect class="progress-cell cell-7" x="208" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:1.88s"/>
+        <rect class="progress-cell cell-8" x="224" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:1.96s"/>
+        <rect class="progress-cell cell-9" x="240" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:2.04s"/>
+        <rect class="progress-cell cell-10" x="256" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:2.12s"/>
+        <rect class="progress-cell cell-11" x="272" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:2.2s"/>
+        <rect class="progress-cell cell-12" x="288" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:2.28s"/>
+        <rect class="progress-cell cell-13" x="304" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:2.36s"/>
+        <rect class="progress-cell cell-14" x="320" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:2.44s"/>
+        <rect class="progress-cell cell-15" x="336" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:2.52s"/>
+        <rect class="progress-cell cell-16" x="352" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:2.6s"/>
+        <rect class="progress-cell cell-17" x="368" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:2.68s"/>
+        <rect class="progress-cell cell-18" x="384" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:2.76s"/>
+        <rect class="progress-cell cell-19" x="400" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:2.84s"/>
+        <rect class="progress-cell cell-20" x="416" y="137" width="12" height="12" rx="2" fill="#E1141A" stroke="#2A1416" stroke-width="1" style="--cell-delay:2.92s"/>
+        </g>
+      </g>
+      <g id="final-status" class="final-line">
+        <path class="status-check" transform="translate(40 167)" d="M1 6.5l3.5 3.5L11 3" fill="none" stroke="#E1141A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+        <text class="status-text" x="58" y="178" fill="#A98F8B" font-size="14" font-weight="400">Everything up-to-date</text>
+      </g>
+    </g>
+  </g>
+</svg>

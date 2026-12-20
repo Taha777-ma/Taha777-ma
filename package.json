@@ -1,0 +1,34 @@
+{
+  "name": "taha777-ma",
+  "version": "1.0.0",
+  "description": "<!--\r **Taha777-ma/Taha777-ma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.",
+  "main": "index.js",
+  "scripts": {
+    "about": "node scripts/generate-about.mjs",
+    "fetch": "node --env-file-if-exists=.env scripts/fetch.mjs",
+    "footer": "node scripts/generate-footer.mjs",
+    "generate": "npm run header && npm run about && npm run stack && npm run stats && npm run projects && npm run links && npm run streak && npm run footer",
+    "header": "node scripts/generate-header.mjs",
+    "links": "node scripts/generate-links.mjs",
+    "projects": "node scripts/generate-projects.mjs",
+    "stack": "node scripts/generate-stack.mjs",
+    "stats": "node scripts/generate-stats.mjs",
+    "streak": "node scripts/generate-streak.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Taha777-ma/Taha777-ma.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Taha777-ma/Taha777-ma/issues"
+  },
+  "homepage": "https://github.com/Taha777-ma/Taha777-ma#readme",
+  "dependencies": {
+    "sharp": "^0.35.6"
+  }
+}
