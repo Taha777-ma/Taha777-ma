@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 350" width="1280" height="350" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="streak-title streak-desc">
   <title id="streak-title">Streak</title>
-  <desc id="streak-desc">Contribution streak card: 72 total contributions (23 private) from 21 Dec 2025 – 24 Dec 2026. Longest streak: 5 days (20 Nov 2026 – 24 Nov 2026). Current streak: 0 days (—).</desc>
+  <desc id="streak-desc">Contribution streak card: 72 total contributions (23 private) from 21 Dec 2025 – 25 Dec 2026. Longest streak: 5 days (20 Nov 2026 – 24 Nov 2026). Current streak: 0 days (—).</desc>
   <style>
     .week-col{opacity:1}
     .day-streak{fill:#FF5A5E}
@@ -32,7 +32,7 @@
       <text class="title-subtitle" x="124" y="55" fill="#A98F8B" font-size="14" font-weight="400">contributions in the last year</text>
       <rect x="40" y="86" width="1200" height="1" fill="#2A1416"/>
     </g>
-    <g id="contribution-grid" data-columns="53" data-rows="7" data-days="369">
+    <g id="contribution-grid" data-columns="53" data-rows="7" data-days="370">
       <g class="week-col" data-week="0" style="--week-delay:0s">
         <rect class="day-cell" data-date="2025-12-21" data-count="0" x="270.5" y="110" width="11" height="11" rx="2" fill="#140708"/>
         <rect class="day-cell" data-date="2025-12-22" data-count="0" x="270.5" y="124" width="11" height="11" rx="2" fill="#140708"/>
@@ -507,7 +507,7 @@
         <rect class="day-cell" data-date="2026-12-22" data-count="0" x="998.5" y="138" width="11" height="11" rx="2" fill="#140708"/>
         <rect class="day-cell" data-date="2026-12-23" data-count="0" x="998.5" y="152" width="11" height="11" rx="2" fill="#140708"/>
         <rect class="day-cell" data-date="2026-12-24" data-count="0" x="998.5" y="166" width="11" height="11" rx="2" fill="#140708"/>
-        <rect class="day-empty" x="998.5" y="180" width="11" height="11" rx="2" fill="none"/>
+        <rect class="day-cell" data-date="2026-12-25" data-count="0" x="998.5" y="180" width="11" height="11" rx="2" fill="#140708"/>
         <rect class="day-empty" x="998.5" y="194" width="11" height="11" rx="2" fill="none"/>
       </g>
     </g>
